@@ -1,3 +1,2 @@
-# Home
-## Team Decisions
-## Meetings
+# Team Decisions
+# Meetings
