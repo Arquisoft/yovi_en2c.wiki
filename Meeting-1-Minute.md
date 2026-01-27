@@ -14,5 +14,5 @@
 - Consider adaptability and usability from the beginning, given that one of the optional features would be to implement a mobile version of the application.
 - Update README with our names in the next class
 
-### ✏️ Meeting Writer
+## ✏️ Meeting Writer
 - Ana Pérez Bango
