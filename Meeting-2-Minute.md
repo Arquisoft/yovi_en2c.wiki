@@ -1,4 +1,4 @@
-# Meeting 1
+# Meeting 2
 - 📆 2nd February 2026
 - ⏰ 12:25 to 13:00 (aprox)
 
