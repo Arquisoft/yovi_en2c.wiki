@@ -16,32 +16,32 @@
 ***
 
 ### Ana : 
-- 6. Runtime View 
-- 7. Deployment view 
-- 8.Cross-cutting Concepts
+- 6 . Runtime View 
+- 7 . Deployment view 
+- 8 .Cross-cutting Concepts
 
 ***
 
 ### # Luisa : 
-- 4. Solution Strategy 
-- 6. Runtime View 
-- 10. Quality Requirements 
+- 4 . Solution Strategy 
+- 6 . Runtime View 
+- 10 . Quality Requirements 
 
 
 ***
 
 ### David : 
-- 2. Architecture Constraints 
-- 3. Context and Scope 
-- 12. Glossary
+- 2 . Architecture Constraints 
+- 3 . Context and Scope 
+- 12 . Glossary
 
 ***
 
 ### Adriana : 
-- 1. Introduction and Goals 
-- 5. Building Block View 
-- 9. Architecture Decisions
-- 11. Risks and Technical Debts
+- 1 . Introduction and Goals 
+- 5 . Building Block View 
+- 9 . Architecture Decisions
+- 11 . Risks and Technical Debts
 
 
 
