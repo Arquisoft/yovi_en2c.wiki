@@ -18,11 +18,11 @@
 ### Ana : 
 - 6 . Runtime View 
 - 7 . Deployment view 
-- 8 .Cross-cutting Concepts
+- 8 . Cross-cutting Concepts
 
 ***
 
-### # Luisa : 
+### Luisa : 
 - 4 . Solution Strategy 
 - 6 . Runtime View 
 - 10 . Quality Requirements 
