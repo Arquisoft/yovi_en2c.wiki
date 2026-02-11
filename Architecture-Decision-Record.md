@@ -41,11 +41,11 @@ We will use MongoDB as our database.
 
 **Consequences**:
 This decision may have the following benefits:
-- Native JSON support — Our user data is already JSON. MongoDB stores documents exactly as our API receives and sends them.
-- Docker friendly — Official image works out of the box. Adding it to docker-compose.yml is easy. 
-- Schema flexibility — We don't know how user data will evolve. Maybe game history, preferences, or statistics. MongoDB lets us add fields without migrations or downtime.
-- Fast onboarding — Various team members have used MongoDB before. 
-- Lightweight — Runs smoothly on development laptops. No need for powerful hardware.
+- Native JSON support, our user data is already JSON. MongoDB stores documents exactly as our API receives and sends them.
+- Docker friendly, official image works out of the box. Adding it to docker-compose.yml is easy. 
+- Schema flexibility, we don't know how user data will evolve. Maybe game history, preferences, or statistics. MongoDB lets us add fields without migrations or downtime.
+- Fast onboarding, various team members have used MongoDB before. 
+- Lightweight, runs smoothly on development laptops. No need for powerful hardware.
 
 At this moment we don have encounter any problem with this decision, but if we need highly relational data in the future, we might have to migrate to a SQL database.
 
