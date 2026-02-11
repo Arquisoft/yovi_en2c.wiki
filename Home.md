@@ -1,3 +1,14 @@
+# 👤 Contributors
+
+| Contributor | Git Account | Contact Email |
+|------------|------------|---------------|
+| Ana Perez Bango | [AnaPB](https://github.com/[AnaPB]) | UO294100@uniovi.es |
+| Adriana Garcia Suarez | [Adrigarsu](https://github.com/[Adrigarsu]) | UO300042@uniovi.es |
+| Jose David Cabo Stroup | [David-Cabo](https://github.com/[David-Cabo]) | UO300535@uniovi.es |
+| Luisa Natalia Rodriguez Torres| [Uo300047](https://github.com/[Uo300047@uniovi.es]) | UO300047@uniovi.es |
+
+
+
 # 🔍 Team Decisions
  ## [Architecture Decision Record](https://github.com/Arquisoft/yovi_en2c/wiki/Architecture-Decision-Record) (Last Update : 11/02/2026)
 ****
