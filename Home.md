@@ -17,3 +17,4 @@
 * ## [2nd Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-2-Minute) - 📆 2/02/2026
 * ## [3nd Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-3-Minute) - 📆 11/02/2026
 * ## [4th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-4-Minute) - 📆 17/02/2026
+* ## [5th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-5-Minute) - 📆 24/02/2026
