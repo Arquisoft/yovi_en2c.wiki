@@ -1,152 +1,153 @@
+----
 
 ## 1. RandomBot (`random.rs`)
 
-### Algoritmo
-El algoritmo más simple posible: **elección aleatoria**. No hay estrategia ni evaluación.
+### Algorithm
+The simplest possible algorithm: **random choice**. There is no strategy or evaluation involved.
 
-### Flujo de ejecución
-1. Obtener todas las celdas vacías del tablero.
-2. Seleccionar una al azar.
-3. Devolver sus coordenadas.
+### Execution Flow
+1. Get all empty cells from the board.
+2. Select one at random.
+3. Return its coordinates.
 
-### Funciones principales
-- **`choose_move`**: Función principal del bot. Llama a `available_cells()` para obtener las celdas libres y usa `rand::rng().choose()` para seleccionar una aleatoriamente.
-- **`name`**: Devuelve el identificador del bot (`"random_bot"`).
+### Main Functions
+- **`choose_move`**: Main bot function. Calls `available_cells()` to get free cells and uses `rand::rng().choose()` to select one randomly.
+- **`name`**: Returns the bot identifier (`"random_bot"`).
 
 ----
 
 ## 2. HeuristicBot (`heuristic_bot.rs`)
 
-### Algoritmo
-**Evaluación greedy por heurísticas**. El bot asigna una puntuación a cada celda vacía basándose en múltiples criterios y elige la de mayor puntuación. No mira hacia el futuro, solo evalúa el beneficio inmediato.
+### Algorithm
+**Greedy evaluation by heuristics**. The bot assigns a score to each empty cell based on multiple criteria and chooses the highest-scoring one. It does not look ahead, only evaluates immediate benefit.
 
-### Flujo de ejecución
-1. Obtener todas las celdas disponibles.
-2. Para cada celda, calcular su puntuación llamando a `evaluate_cell`.
-3. Seleccionar la celda con mayor puntuación.
-4. Devolver sus coordenadas.
+### Execution Flow
+1. Get all available cells.
+2. For each cell, calculate its score by calling `evaluate_cell`.
+3. Select the cell with the highest score.
+4. Return its coordinates.
 
-### Funciones principales de evaluación
-- **`evaluate_cell`**: Función central que calcula la puntuación total de una celda sumando todas las heurísticas.
-- **`calculate_center_balance_score`**: Puntúa la celda según su proximidad al centro del tablero. A más cerca del centro, más puntos.
-- **`calculate_proximity_to_bot_cells`**: Suma puntos por cada celda del bot adyacente (distancia 1) o cercana (distancia 2) a la celda evaluada.
-- **`calculate_blocking_score`**: Similar a la anterior, pero con las celdas del oponente. Sirve para valorar movimientos que bloquean al rival.
-- **`calculate_edge_bonus`**: Da puntos si la celda toca uno o dos lados del tablero.
-- **`calculate_side_connection_bonus`**: Bonificación especial por tocar lados, especialmente si ya tenemos celdas cerca.
-- **`calculate_bridge_potential`**: Detecta patrones de "puente" (distancias específicas entre celdas) que pueden ser útiles para futuras conexiones.
-- **`calculate_central_control`**: Otra métrica de control del centro, similar a `center_balance_score` pero con diferente fórmula.
-- **`calculate_block_opponent_connection`**: Evalúa si la celda puede interrumpir una posible conexión del oponente hacia la victoria.
-- **`calculate_winning_block_bonus`**: Da una puntuación muy alta si la celda completa una línea ganadora para el bot o bloquea la del oponente.
-- **`check_winning_line`**: Verifica si un conjunto de celdas (las del bot más la candidata) forman una línea ganadora que toca los tres lados.
+### Main Evaluation Functions
+- **`evaluate_cell`**: Core function that calculates the total score for a cell by summing all heuristics.
+- **`calculate_center_balance_score`**: Scores the cell based on its proximity to the board's center. The closer to the center, the more points.
+- **`calculate_proximity_to_bot_cells`**: Adds points for each bot cell adjacent (distance 1) or close (distance 2) to the evaluated cell.
+- **`calculate_blocking_score`**: Similar to the previous one, but with opponent cells. Used to value moves that block the rival.
+- **`calculate_edge_bonus`**: Gives points if the cell touches one or two sides of the board.
+- **`calculate_side_connection_bonus`**: Special bonus for touching sides, especially if we already have nearby cells.
+- **`calculate_bridge_potential`**: Detects "bridge" patterns (specific distances between cells) that may be useful for future connections.
+- **`calculate_central_control`**: Another center control metric, similar to `center_balance_score` but with a different formula.
+- **`calculate_block_opponent_connection`**: Evaluates if the cell can interrupt a possible opponent connection towards victory.
+- **`calculate_winning_block_bonus`**: Gives a very high score if the cell completes a winning line for the bot or blocks the opponent's.
+- **`check_winning_line`**: Checks if a set of cells (bot's cells plus the candidate) form a winning line touching all three sides.
 
 ----
 
 ## 3. MinimaxBot (`minimax_bot.rs`)
 
-### Algoritmo
-**Minimax clásico**. El bot simula el juego hasta una profundidad determinada, asumiendo que el oponente siempre elegirá el movimiento que minimiza la puntuación del bot (y maximiza la suya). El bot elige el movimiento que maximiza su puntuación futura.
+### Algorithm
+**Classic Minimax**. The bot simulates the game up to a certain depth, assuming the opponent will always choose the move that minimizes the bot's score (and maximizes their own). The bot chooses the move that maximizes its future score.
 
-### Flujo de ejecución (en `choose_move`)
-1. Obtener todas las celdas disponibles.
-2. Para cada celda candidata:
-   - Simular colocar una ficha del bot en esa celda.
-   - Llamar a `minimax` sobre el nuevo tablero, con profundidad `max_depth - 1` y turno del humano (`is_bot_turn = false`).
-   - Guardar la puntuación devuelta.
-3. Elegir la celda con la puntuación más alta.
+### Execution Flow (in `choose_move`)
+1. Get all available cells.
+2. For each candidate cell:
+   - Simulate placing a bot piece on that cell.
+   - Call `minimax` on the new board, with depth `max_depth - 1` and human's turn (`is_bot_turn = false`).
+   - Store the returned score.
+3. Choose the cell with the highest score.
 
-### Flujo de ejecución (en `minimax`)
-1. **Condiciones de parada:**
-   - Si `depth == 0`, evaluar el tablero con `evaluate_board` y devolver la puntuación.
-   - Si el bot ha ganado, devolver `WIN_SCORE`.
-   - Si el humano ha ganado, devolver `LOSE_SCORE`.
-   - Si no hay movimientos, devolver 0 (empate).
-2. **Turno del bot (maximizar):**
-   - Para cada movimiento posible:
-     - Simular el movimiento.
-     - Llamar recursivamente a `minimax` con `depth-1` y turno del humano.
-     - Quedarse con el valor máximo (`max_eval`).
-3. **Turno del humano (minimizar):**
-   - Para cada movimiento posible:
-     - Simular el movimiento.
-     - Llamar recursivamente a `minimax` con `depth-1` y turno del bot.
-     - Quedarse con el valor mínimo (`min_eval`).
-4. Devolver el valor calculado.
+### Execution Flow (in `minimax`)
+1. **Stopping conditions:**
+   - If `depth == 0`, evaluate the board with `evaluate_board` and return the score.
+   - If the bot has won, return `WIN_SCORE`.
+   - If the human has won, return `LOSE_SCORE`.
+   - If there are no moves, return 0 (draw).
+2. **Bot's turn (maximize):**
+   - For each possible move:
+     - Simulate the move.
+     - Recursively call `minimax` with `depth-1` and human's turn.
+     - Keep the maximum value (`max_eval`).
+3. **Human's turn (minimize):**
+   - For each possible move:
+     - Simulate the move.
+     - Recursively call `minimax` with `depth-1` and bot's turn.
+     - Keep the minimum value (`min_eval`).
+4. Return the calculated value.
 
-### Funciones principales
-- **`minimax`**: Implementación recursiva del algoritmo. Alterna entre maximizar y minimizar según el turno.
-- **`evaluate_board`**: Evalúa un tablero desde la perspectiva del bot. Considera:
-  - Cuántos lados diferentes tocan las fichas del bot.
-  - El tamaño del grupo conexo más grande.
-  - El control del centro.
-  - El bloqueo al oponente.
-- **`find_largest_connected_group`**: Encuentra el grupo de fichas conectadas más grande para un jugador. Usa DFS (Depth-First Search) sobre las coordenadas.
-- **`check_winner`**: Verifica si un jugador ha ganado comprobando si tiene fichas tocando los tres lados.
+### Main Functions
+- **`minimax`**: Recursive implementation of the algorithm. Alternates between maximizing and minimizing depending on the turn.
+- **`evaluate_board`**: Evaluates a board from the bot's perspective. Considers:
+  - How many different sides the bot's pieces touch.
+  - The size of the largest connected group.
+  - Center control.
+  - Blocking the opponent.
+- **`find_largest_connected_group`**: Finds the largest connected group of pieces for a player. Uses DFS (Depth-First Search) on the coordinates.
+- **`check_winner`**: Checks if a player has won by verifying if they have pieces touching all three sides.
 
 ----
 
 ## 4. AlfaBetaBot (`alfa_beta_bot.rs`)
 
-### Algoritmo
-**Minimax con poda alfa-beta**. Es una optimización del Minimax que elimina ramas del árbol de juego que no pueden mejorar el resultado actual, ahorrando tiempo de cómputo. Además, incorpora una tabla de transposición para no reevaluar posiciones ya visitadas y ordena los movimientos para mejorar la poda.
+### Algorithm
+**Minimax with alpha-beta pruning**. It's an optimization of Minimax that eliminates branches of the game tree that cannot improve the current result, saving computation time. It also incorporates a transposition table to avoid re-evaluating already visited positions and orders moves to improve pruning.
 
-### Flujo de ejecución (en `choose_move_internal`)
-1. Obtener todas las celdas disponibles.
-2. Ordenar los movimientos con `order_moves` (los más prometedores primero).
-3. Para cada movimiento candidato (en orden):
-   - Simular colocar una ficha del bot.
-   - Llamar a `alphabeta` sobre el nuevo tablero, con profundidad `max_depth - 1`, alfa = `i32::MIN`, beta = `i32::MAX` y turno del humano (`is_bot_turn = false`).
-   - Actualizar la mejor puntuación y el mejor movimiento.
-4. Devolver el mejor movimiento.
+### Execution Flow (in `choose_move_internal`)
+1. Get all available cells.
+2. Order the moves with `order_moves` (most promising first).
+3. For each candidate move (in order):
+   - Simulate placing a bot piece.
+   - Call `alphabeta` on the new board, with depth `max_depth - 1`, alpha = `i32::MIN`, beta = `i32::MAX` and human's turn (`is_bot_turn = false`).
+   - Update the best score and best move.
+4. Return the best move.
 
-### Flujo de ejecución (en `alphabeta`)
-1. **Incrementar contador** de nodos evaluados.
-2. **Consultar tabla de transposición**:
-   - Calcular hash del tablero con `hash_board`.
-   - Si existe una entrada con profundidad suficiente y el flag adecuado (`Exact`, `Lower` o `Upper`), devolver el score almacenado.
-3. **Condiciones de parada:**
-   - Si `depth == 0`, evaluar con `evaluate_board`.
-   - Si el bot ha ganado, devolver `WIN_NOW`.
-   - Si el humano ha ganado, devolver `-WIN_NOW`.
-   - Si no hay movimientos, devolver 0.
-4. **Ordenar movimientos** con `order_moves`.
-5. **Turno del bot (maximizar):**
-   - Inicializar `best_score` como `i32::MIN`.
-   - Para cada movimiento en orden:
-     - Simular el movimiento.
-     - Llamar recursivamente a `alphabeta` con `depth-1`, alfa, beta y turno del humano.
-     - Actualizar `best_score` y `alfa` (`alfa = alfa.max(eval)`).
-     - **Poda alfa-beta**: Si `beta <= alfa`, romper el bucle (no explorar más movimientos).
-6. **Turno del humano (minimizar):**
-   - Inicializar `best_score` como `i32::MAX`.
-   - Para cada movimiento en orden:
-     - Simular el movimiento.
-     - Llamar recursivamente a `alphabeta` con `depth-1`, alfa, beta y turno del bot.
-     - Actualizar `best_score` y `beta` (`beta = beta.min(eval)`).
-     - **Poda alfa-beta**: Si `beta <= alfa`, romper el bucle.
-7. **Almacenar en tabla de transposición**:
-   - Determinar el flag (`Exact`, `Lower`, `Upper`) comparando `best_score` con los alfa/beta originales.
-   - Guardar entrada con `score`, `depth`, `flag`.
-8. Devolver `best_score`.
+### Execution Flow (in `alphabeta`)
+1. **Increment counter** of evaluated nodes.
+2. **Consult transposition table**:
+   - Calculate board hash with `hash_board`.
+   - If an entry exists with sufficient depth and the appropriate flag (`Exact`, `Lower`, or `Upper`), return the stored score.
+3. **Stopping conditions:**
+   - If `depth == 0`, evaluate with `evaluate_board`.
+   - If the bot has won, return `WIN_NOW`.
+   - If the human has won, return `-WIN_NOW`.
+   - If there are no moves, return 0.
+4. **Order moves** with `order_moves`.
+5. **Bot's turn (maximize):**
+   - Initialize `best_score` as `i32::MIN`.
+   - For each move in order:
+     - Simulate the move.
+     - Recursively call `alphabeta` with `depth-1`, alpha, beta and human's turn.
+     - Update `best_score` and `alpha` (`alpha = alpha.max(eval)`).
+     - **Alpha-beta pruning**: If `beta <= alpha`, break the loop (stop exploring more moves).
+6. **Human's turn (minimize):**
+   - Initialize `best_score` as `i32::MAX`.
+   - For each move in order:
+     - Simulate the move.
+     - Recursively call `alphabeta` with `depth-1`, alpha, beta and bot's turn.
+     - Update `best_score` and `beta` (`beta = beta.min(eval)`).
+     - **Alpha-beta pruning**: If `beta <= alpha`, break the loop.
+7. **Store in transposition table**:
+   - Determine the flag (`Exact`, `Lower`, `Upper`) by comparing `best_score` with the original alpha/beta.
+   - Save entry with `score`, `depth`, `flag`.
+8. Return `best_score`.
 
-### Funciones principales
-- **`alphabeta`**: Implementación recursiva del algoritmo con poda.
-- **`evaluate_board`**: Similar a la de `MinimaxBot` pero más compleja. Evalúa:
-  - Victoria inmediata (devuelve `WIN_NOW` o `-WIN_NOW`).
-  - Grupos conexos y su conexión a lados (`CONNECT_ONE_SIDE`, `CONNECT_TWO_SIDES`).
-  - Patrones de puente (`bridge_patterns_score`).
-  - Conexiones virtuales (`virtual_connections_score`).
-  - Control del centro (`center_control_score`).
-  - Movilidad (`mobility_score`).
-  - Bloqueo al oponente (`blocking_score`).
-  - Proximidad (`proximity_score`).
-- **`order_moves`**: Ordena los movimientos para mejorar la poda. Da prioridad a:
-  - Movimientos que dan la victoria inmediata.
-  - Movimientos que bloquean la victoria del oponente.
-  - Movimientos en lados o cerca del centro.
-- **`hash_board`**: Genera un hash del estado del tablero (usando las celdas disponibles) para la tabla de transposición.
-- **`check_winner`**: Verifica si un jugador ha ganado (similar a la de Minimax).
-- **`find_all_connected_groups`**: Encuentra todos los grupos conexos de un conjunto de celdas.
-- **`bridge_patterns_score`**: Detecta patrones específicos de distancia entre celdas que forman "puentes".
-- **`virtual_connections_score`**: Puntúa las "conexiones virtuales" (celdas que no están ocupadas pero podrían ser importantes).
-- **`get_virtual_neighbors`**: Calcula los vecinos virtuales de una celda (a distancia de salto).
-- **`detect_winning_threat`**: Detecta si el oponente tiene una amenaza de victoria en su siguiente movimiento.
+### Main Functions
+- **`alphabeta`**: Recursive implementation of the algorithm with pruning.
+- **`evaluate_board`**: Similar to MinimaxBot's but more complex. Evaluates:
+  - Immediate victory (returns `WIN_NOW` or `-WIN_NOW`).
+  - Connected groups and their connection to sides (`CONNECT_ONE_SIDE`, `CONNECT_TWO_SIDES`).
+  - Bridge patterns (`bridge_patterns_score`).
+  - Virtual connections (`virtual_connections_score`).
+  - Center control (`center_control_score`).
+  - Mobility (`mobility_score`).
+  - Opponent blocking (`blocking_score`).
+  - Proximity (`proximity_score`).
+- **`order_moves`**: Orders moves to improve pruning. Prioritizes:
+  - Moves that give immediate victory.
+  - Moves that block opponent's victory.
+  - Moves on sides or near the center.
+- **`hash_board`**: Generates a hash of the board state (using available cells) for the transposition table.
+- **`check_winner`**: Checks if a player has won (similar to Minimax's).
+- **`find_all_connected_groups`**: Finds all connected groups from a set of cells.
+- **`bridge_patterns_score`**: Detects specific distance patterns between cells that form "bridges".
+- **`virtual_connections_score`**: Scores "virtual connections" (cells that are not occupied but could be important).
+- **`get_virtual_neighbors`**: Calculates the virtual neighbors of a cell (at jump distance).
+- **`detect_winning_threat`**: Detects if the opponent has a winning threat on their next move.
