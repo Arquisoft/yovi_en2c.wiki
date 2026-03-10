@@ -151,3 +151,30 @@ The simplest possible algorithm: **random choice**. There is no strategy or eval
 - **`virtual_connections_score`**: Scores "virtual connections" (cells that are not occupied but could be important).
 - **`get_virtual_neighbors`**: Calculates the virtual neighbors of a cell (at jump distance).
 - **`detect_winning_threat`**: Detects if the opponent has a winning threat on their next move.
+
+----
+
+## 5. MoteCarloBot (`mote_carlo_bot.rs`)
+
+**Algorithm**
+Monte Carlo simulation. The bot evaluates moves by running multiple random playouts (simulations) from the current board state. It selects the move with the highest win rate based on these simulations.
+
+**Execution Flow (in `choose_move`)**
+1. Get all available cells from the board.
+2. For each candidate cell:
+   - Simulate placing the bot's piece there.
+   - Run a large number (`num_simulations`) of random playouts from this state.
+   - In each playout, both players make random moves until the game ends.
+   - Record how many times this candidate move led to a win.
+3. Calculate the win rate for each candidate (wins / simulations).
+4. Choose the cell with the highest win rate.
+5. If multiple cells have the same rate, select one randomly.
+
+**Main Functions**
+- **`choose_move`**: Main bot function. Orchestrates the simulation process for each possible move.
+- **`simulate_game`**: Runs a single random playout from a given board state. It alternates turns randomly until a winner is determined or the board is full (draw).
+- **`get_available_cells`**: Utility to fetch all empty cells on the board.
+- **`place_piece`**: Simulates placing a piece on the board for a player during a playout.
+- **`check_winner`**: Determines if a player has won in the current playout state.
+
+This bot's performance depends heavily on the number of simulations (`num_simulations`). More simulations generally lead to better decisions but require more processing time.
