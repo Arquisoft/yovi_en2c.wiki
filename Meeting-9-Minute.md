@@ -19,14 +19,17 @@ It was decided:
 ***
 
 ## Open issues
-
-
-
-
+- **[#45](/Arquisoft/yovi_en2c/issues/45)** : Update README
+- **[#48](/Arquisoft/yovi_en2c/issues/48)** : Update ADR and documentation
+- **[#57](/Arquisoft/yovi_en2c/issues/57)** : Allow user to select Bot difficulty
+- **[#58](/Arquisoft/yovi_en2c/issues/58)** : Allow user to select board size
+- **[#59](/Arquisoft/yovi_en2c/issues/59)** : Save game reuslts into database
+- **[#60](/Arquisoft/yovi_en2c/issues/60)** : Create statistics view for user 
+- **[#63](/Arquisoft/yovi_en2c/issues/63)** : Fix authtication service
+- **[#64](/Arquisoft/yovi_en2c/issues/64)** : Fix GameOver screen
 
 ## New issues
-
-
+None
 
 ***
 
