@@ -18,12 +18,13 @@
 
 
 # 👥 Meetings
-* ## [1st Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-1-Minute) - 📆 27/01/2026
-* ## [2nd Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-2-Minute) - 📆 2/02/2026
-* ## [3nd Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-3-Minute) - 📆 11/02/2026
-* ## [4th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-4-Minute) - 📆 17/02/2026
-* ## [5th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-5-Minute) - 📆 24/02/2026
-* ## [6th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-6-Minute) - 📆 03/03/2026
-* ## [7th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-7-Minute) - 📆 10/02/2026
-* ## [8th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-8-Minute) - 📆 11/03/2026
-* ## [9th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-9-Minute) - 📆 17/03/2026
+* ## [1st Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-01-Minute) - 📆 27/01/2026
+* ## [2nd Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-02-Minute) - 📆 2/02/2026
+* ## [3nd Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-03-Minute) - 📆 11/02/2026
+* ## [4th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-04-Minute) - 📆 17/02/2026
+* ## [5th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-05-Minute) - 📆 24/02/2026
+* ## [6th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-06-Minute) - 📆 03/03/2026
+* ## [7th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-07-Minute) - 📆 10/02/2026
+* ## [8th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-08-Minute) - 📆 11/03/2026
+* ## [9th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-09-Minute) - 📆 17/03/2026
+* ## [10th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-10-Minute) - 📆 24/03/2026
