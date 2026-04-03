@@ -4,7 +4,6 @@
 |------------|------------|---------------|
 | Ana Perez Bango | [AnaPB](https://github.com/AnaPB8) | UO294100@uniovi.es |
 | Adriana Garcia Suarez | [Adrigarsu](https://github.com/Adrigarsu) | UO300042@uniovi.es |
-| Luisa Natalia Rodriguez Torres| [Uo300047](https://github.com/Uo300047@uniovi.es) | UO300047@uniovi.es |
 
 
 
