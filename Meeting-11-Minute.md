@@ -30,12 +30,14 @@ As a possible extra funcionality for the web we have in mind the online multipla
 None 
 
 ## New issues
-- **[#64](/Arquisoft/yovi_en2c/issues/64)** : Fix GameOver screen
-- **[#64](/Arquisoft/yovi_en2c/issues/64)** : Fix GameOver screen
-- **[#64](/Arquisoft/yovi_en2c/issues/64)** : Fix GameOver screen
-- **[#64](/Arquisoft/yovi_en2c/issues/64)** : Fix GameOver screen
-- **[#64](/Arquisoft/yovi_en2c/issues/64)** : Fix GameOver screen
-- **[#64](/Arquisoft/yovi_en2c/issues/64)** : Fix GameOver screen
+- **[#92](/Arquisoft/yovi_en2c/issues/92)** : Improve password managment
+- **[#93](/Arquisoft/yovi_en2c/issues/93)** : Improve GameBoard
+- **[#94](/Arquisoft/yovi_en2c/issues/94)** : Imrpove Game button
+- **[#95](/Arquisoft/yovi_en2c/issues/95)** : E2E test
+- **[#96](/Arquisoft/yovi_en2c/issues/96)** : Load testing
+- **[#97](/Arquisoft/yovi_en2c/issues/97)** : Setup Prometheus
+- **[#98](/Arquisoft/yovi_en2c/issues/98)** : Setup Grafana
+- **[#99](/Arquisoft/yovi_en2c/issues/99)** : Update Docu
 
 
 ***
