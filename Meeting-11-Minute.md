@@ -27,7 +27,7 @@ As a possible extra funcionality for the web we have in mind the online multipla
 ***
 
 ## Open issues
-None 
+- **[#60](/Arquisoft/yovi_en2c/issues/60)** : Statistics view
 
 ## New issues
 - **[#92](/Arquisoft/yovi_en2c/issues/92)** : Improve password managment
