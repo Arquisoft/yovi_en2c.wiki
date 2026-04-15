@@ -13,6 +13,8 @@
 
 # 🧭 Guides
  * ## [Bot Implementations](https://github.com/Arquisoft/yovi_en2c/wiki/Bots-Implementations)
+ * ## [Monitoring: Prometheus & Grafana](https://github.com/Arquisoft/yovi_en2c/wiki/Monitoring:-Prometheus-&-Grafana)
+
 ****
 
 
@@ -27,3 +29,4 @@
 * ## [8th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-08-Minute) - 📆 11/03/2026
 * ## [9th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-09-Minute) - 📆 17/03/2026
 * ## [10th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-10-Minute) - 📆 24/03/2026
+* ## [11th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-11-Minute) - 📆 7/03/2026
