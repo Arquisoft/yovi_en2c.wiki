@@ -17,6 +17,12 @@
 
 ****
 
+# 💻 Usability test
+ * ## [Usability test 16/04/2026](https://github.com/Arquisoft/yovi_en2c/wiki/Real-Users-Usability-Test)
+
+
+****
+
 
 # 👥 Meetings
 * ## [1st Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-01-Minute) - 📆 27/01/2026
