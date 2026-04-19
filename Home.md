@@ -21,7 +21,7 @@
 
 # 💻 Usability test
  * ## [Usability test 16/04/2026](https://github.com/Arquisoft/yovi_en2c/wiki/Real-Users-Usability-Test)
-
+ * ## [Usability improvements after 16/04 test](https://github.com/Arquisoft/yovi_en2c/wiki/UI-Usability-Improvements)
 
 ****
 
