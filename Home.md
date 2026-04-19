@@ -14,6 +14,8 @@
 # 🧭 Guides
  * ## [Bot Implementations](https://github.com/Arquisoft/yovi_en2c/wiki/Bots-Implementations)
  * ## [Monitoring: Prometheus & Grafana](https://github.com/Arquisoft/yovi_en2c/wiki/Monitoring:-Prometheus-&-Grafana)
+ * ## [Hints for player in game](https://github.com/Arquisoft/yovi_en2c/wiki/Hint-System)
+
 
 ****
 
