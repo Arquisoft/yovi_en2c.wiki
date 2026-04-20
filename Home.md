@@ -9,6 +9,17 @@ Welcome to the **Yovi en2c** wiki! This is the hub where you'll find all project
 *   **🌐 Play now:** [https://yovi.13.63.89.84.sslip.io](https://yovi.13.63.89.84.sslip.io)
 *   **🐙 Source code:** [GitHub - Arquisoft/yovi_en2c](https://github.com/Arquisoft/yovi_en2c)
 
+## 👩‍💻 Contributors
+
+The team that makes this possible:
+
+| Name | GitHub | Email |
+| :--- | :--- | :--- |
+| Ana Pérez Bango | [@AnaPB8](https://github.com/AnaPB8) | [UO294100@uniovi.es](mailto:UO294100@uniovi.es) |
+| Adriana García Suárez | [@Adrigarsu](https://github.com/Adrigarsu) | [UO300042@uniovi.es](mailto:UO300042@uniovi.es) |
+
+And the register of all the [Team meetings](https://github.com/Arquisoft/yovi_en2c/wiki/Meetings)
+
 ## ✨ Key Features
 
 *   **👤 User system:** Register and log in with JWT authentication.
@@ -31,15 +42,6 @@ The system is built as a set of independent services, orchestrated with Docker a
 *   **🤝 `botapi` (Backend - Node.js):** The interoperability interface. Allows external bots to communicate with our `gamey` engine.
 
 **Want the details?** Start with the [Architecture Decision Record (ADR)](Architecture-Decision-Record) and our [Development Wiki](https://github.com/Arquisoft/yovi_en2c/wiki).
-
-## 👩‍💻 Contributors
-
-The team that makes this possible:
-
-| Name | GitHub | Email |
-| :--- | :--- | :--- |
-| Ana Pérez Bango | [@AnaPB8](https://github.com/AnaPB8) | [UO294100@uniovi.es](mailto:UO294100@uniovi.es) |
-| Adriana García Suárez | [@Adrigarsu](https://github.com/Adrigarsu) | [UO300042@uniovi.es](mailto:UO300042@uniovi.es) |
 
 ## 🚀 Getting Started
 
