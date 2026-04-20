@@ -1,41 +1,53 @@
-# 👤 Contributors
+# 🎮 Yovi en2c
 
-| Contributor | Git Account | Contact Email |
-|------------|------------|---------------|
-| Ana Perez Bango | [AnaPB](https://github.com/AnaPB8) | UO294100@uniovi.es |
-| Adriana Garcia Suarez | [Adrigarsu](https://github.com/Adrigarsu) | UO300042@uniovi.es |
+Welcome to the **Yovi en2c** wiki! This is the hub where you'll find all project documentation, from architecture to meeting notes. We are an enthusiastic team developing an abstract strategy game as part of the Software Architecture (ASW) course at the University of Oviedo.
 
+## 🌟 What is Yovi en2c?
 
+**Yovi en2c** is a web platform to play **Game Y**, an abstract turn-based strategy game on a triangular board. The goal is to connect the three sides of the board before your opponent.
 
-# 🔍 Team Decisions
- ## [Architecture Decision Record](https://github.com/Arquisoft/yovi_en2c/wiki/Architecture-Decision-Record) (Last Update : 11/02/2026)
-****
+*   **🌐 Play now:** [https://yovi.13.63.89.84.sslip.io](https://yovi.13.63.89.84.sslip.io)
+*   **🐙 Source code:** [GitHub - Arquisoft/yovi_en2c](https://github.com/Arquisoft/yovi_en2c)
 
-# 🧭 Guides
- * ## [Bot Implementations](https://github.com/Arquisoft/yovi_en2c/wiki/Bots-Implementations)
- * ## [Monitoring: Prometheus & Grafana](https://github.com/Arquisoft/yovi_en2c/wiki/Monitoring:-Prometheus-&-Grafana)
- * ## [Hints for player in game](https://github.com/Arquisoft/yovi_en2c/wiki/Hint-System)
+## ✨ Key Features
 
+*   **👤 User system:** Register and log in with JWT authentication.
+*   **🤖 AI opponent:** Fight a bot with **5 difficulty levels** (Expert mode uses Monte Carlo!).
+*   **🎲 Variable board:** Choose board size before each match.
+*   **📜 History & Ranking:** Review past games and check the leaderboard.
+*   **🌍 Internationalization (i18n):** Interface available in **Spanish and English**.
+*   **🤝 Interoperability:** A public REST API for external bots to compete against each other.
+*   **📊 Monitoring:** Track performance with **Prometheus and Grafana**.
 
-****
+## 🏛️ Microservices Architecture (At a glance)
 
-# 💻 Usability test
- * ## [Usability test 16/04/2026](https://github.com/Arquisoft/yovi_en2c/wiki/Real-Users-Usability-Test)
- * ## [Usability improvements after 16/04 test](https://github.com/Arquisoft/yovi_en2c/wiki/UI-Usability-Improvements)
+The system is built as a set of independent services, orchestrated with Docker and an NGINX reverse proxy.
 
-****
+*   **🎨 `webapp` (Frontend):** React + TypeScript with Vite.
+*   **👥 `users` (Backend - Node.js):** Manages users and their histories in MongoDB.
+*   **🔑 `authentication` (Backend - Node.js):** Dedicated JWT token generation and validation.
+*   **🚪 `gateway` (Backend - Node.js):** The application's doorkeeper. Routes frontend traffic to internal services.
+*   **🧠 `gamey` (Game engine - Rust):** The brain of the operation. Implements all game logic and AI bots. The fastest and most robust service!
+*   **🤝 `botapi` (Backend - Node.js):** The interoperability interface. Allows external bots to communicate with our `gamey` engine.
 
+**Want the details?** Start with the [Architecture Decision Record (ADR)](Architecture-Decision-Record) and our [Development Wiki](https://github.com/Arquisoft/yovi_en2c/wiki).
 
-# 👥 Meetings
-* ## [1st Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-01-Minute) - 📆 27/01/2026
-* ## [2nd Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-02-Minute) - 📆 2/02/2026
-* ## [3nd Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-03-Minute) - 📆 11/02/2026
-* ## [4th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-04-Minute) - 📆 17/02/2026
-* ## [5th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-05-Minute) - 📆 24/02/2026
-* ## [6th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-06-Minute) - 📆 03/03/2026
-* ## [7th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-07-Minute) - 📆 10/02/2026
-* ## [8th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-08-Minute) - 📆 11/03/2026
-* ## [9th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-09-Minute) - 📆 17/03/2026
-* ## [10th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-10-Minute) - 📆 24/03/2026
-* ## [11th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-11-Minute) - 📆 7/03/2026
-* ## [12th Meeting ](https://github.com/Arquisoft/yovi_en2c/wiki/Meeting-12-Minute) - 📆 14/03/2026
+## 👩‍💻 Contributors
+
+The team that makes this possible:
+
+| Name | GitHub | Email |
+| :--- | :--- | :--- |
+| Ana Pérez Bango | [@AnaPB8](https://github.com/AnaPB8) | [UO294100@uniovi.es](mailto:UO294100@uniovi.es) |
+| Adriana García Suárez | [@Adrigarsu](https://github.com/Adrigarsu) | [UO300042@uniovi.es](mailto:UO300042@uniovi.es) |
+
+## 🚀 Getting Started
+
+1.  **Play online:** Go to [our deployment](https://yovi.13.63.89.84.sslip.io), register, and try the game.
+2.  **Explore the wiki:** Use the left sidebar to navigate guides, meeting notes, and technical docs.
+3.  **Run locally (development mode):**
+    ```bash
+    git clone https://github.com/Arquisoft/yovi_en2c.git
+    cd yovi_en2c
+    # Create your .env file with the required environment variables
+    docker-compose up --build
