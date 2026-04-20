@@ -20,6 +20,8 @@ The team that makes this possible:
 
 And the register of all the [Team meetings](https://github.com/Arquisoft/yovi_en2c/wiki/Meetings)
 
+**Thanks to** [Luisa Natalia Rodriguez Torres](https://github.com/Uo300047@uniovi.es) & [David Cabo Stroup](https://github.com/David-Cabo) for their contributions in the early development of the project! 🙌
+
 ## ✨ Key Features
 
 *   **👤 User system:** Register and log in with JWT authentication.
