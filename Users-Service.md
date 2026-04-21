@@ -1,4 +1,3 @@
-# Users Service
  
 The `users` service is the persistence layer of the application. It manages user accounts and game history, and is the only service that talks directly to the MongoDB database.
  
