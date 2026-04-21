@@ -21,9 +21,9 @@
 * [⚙️ Gamey Service](https://github.com/Arquisoft/yovi_en2c/wiki/Gamey-Service)
 
 ### 🚀 Infrastructure
-* [🌐 Nginx](https://github.com/Arquisoft/yovi_en2c/wiki/Nginx)
+* [🌐 Nginx](https://github.com/Arquisoft/yovi_en2c/wiki/Nginx-%E2%80%94-Reverse-Proxy-&-TLS-Termination)
 * [📊 Monitoring (Prometheus & Grafana)](https://github.com/Arquisoft/yovi_en2c/wiki/Monitoring:-Prometheus-&-Grafana)
-* [🔄 CI/CD Pipeline](https://github.com/Arquisoft/yovi_en2c/wiki/CICD-Pipeline)
+* [🔄 CI/CD Pipeline](https://github.com/Arquisoft/yovi_en2c/wiki/CI-CD-Pipeline)
 
 
 ## 🧪 Usability
