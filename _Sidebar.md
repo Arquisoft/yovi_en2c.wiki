@@ -8,9 +8,23 @@
 *   [📝 Architecture Decision Record (ADR)](https://github.com/Arquisoft/yovi_en2c/wiki/Architecture-Decision-Record)
 
 ## 🧭 Guides & Development
-*   [🤖 Bot Implementations](https://github.com/Arquisoft/yovi_en2c/wiki/Bots-Implementations)
-*   [📊 Monitoring (Prometheus & Grafana)](https://github.com/Arquisoft/yovi_en2c/wiki/Monitoring:-Prometheus-&-Grafana)
-*   [💡 Player Hints](https://github.com/Arquisoft/yovi_en2c/wiki/Hint-System)
+
+### 🎮 Game
+* [🕹️ Game Modes](https://github.com/Arquisoft/yovi_en2c/wiki/Game-Modes)
+* [🤖 Bot Implementations](https://github.com/Arquisoft/yovi_en2c/wiki/Bots-Implementations)
+* [💡 Player Hints](https://github.com/Arquisoft/yovi_en2c/wiki/Hint-System)
+
+### 🏗️ Services
+* [🔀 Gateway Service](https://github.com/Arquisoft/yovi_en2c/wiki/Gateway-Service)
+* [🔐 Authentication Service](https://github.com/Arquisoft/yovi_en2c/wiki/Authentication-Service)
+* [👤 Users Service](https://github.com/Arquisoft/yovi_en2c/wiki/Users-Service)
+* [⚙️ Gamey Service](https://github.com/Arquisoft/yovi_en2c/wiki/Gamey-Service)
+
+### 🚀 Infrastructure
+* [🌐 Nginx](https://github.com/Arquisoft/yovi_en2c/wiki/Nginx)
+* [📊 Monitoring (Prometheus & Grafana)](https://github.com/Arquisoft/yovi_en2c/wiki/Monitoring:-Prometheus-&-Grafana)
+* [🔄 CI/CD Pipeline](https://github.com/Arquisoft/yovi_en2c/wiki/CICD-Pipeline)
+
 
 ## 🧪 Usability
 *   [📋 Usability Test (16/04/2026)](https://github.com/Arquisoft/yovi_en2c/wiki/Real-Users-Usability-Test)
