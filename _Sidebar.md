@@ -26,7 +26,11 @@
 * [🔄 CI/CD Pipeline](https://github.com/Arquisoft/yovi_en2c/wiki/CI-CD-Pipeline)
 
 
-## 🧪 Usability
+## 🧪 Testing
+ 
+### Load testing 
+
+ ### Usability
 *   [📋 Usability Test (16/04/2026)](https://github.com/Arquisoft/yovi_en2c/wiki/Real-Users-Usability-Test)
 *   [✅ Post-Test Improvements](https://github.com/Arquisoft/yovi_en2c/wiki/UI-Usability-Improvements)
 
