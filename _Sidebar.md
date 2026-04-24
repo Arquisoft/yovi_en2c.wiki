@@ -29,6 +29,8 @@
 ## 🧪 Testing
  
 ### Load testing 
+* [🧱 Load Testing Guide](https://github.com/Arquisoft/yovi_en2c/wiki/Load-Testing-Guide)
+* [📄 Load Testing Results](https://github.com/Arquisoft/yovi_en2c/wiki/Load-Testing-Results)
 
  ### Usability
 *   [📋 Usability Test (16/04/2026)](https://github.com/Arquisoft/yovi_en2c/wiki/Real-Users-Usability-Test)
