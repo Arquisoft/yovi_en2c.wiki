@@ -43,7 +43,7 @@ No issues were found and the gaming experience was enjoyable.
  
 ### Experience an issues found
  
-Person B won against the extreme bot twice, the played a multiplayer match against Person A and won again. A third match was played against the extreme bot and this one was lost, but a fourth one was won once again. The experience was in dark mode, spanish and without hints, undos and time limits.
+Person B won against the extreme bot twice, the played a multiplayer match against Person A and won again. A third match was played against the extreme bot and this one was lost, but a fourth one was won once again. The experience was in dark mode, spanish and without hints, undos and time limits. No issues were found, and the experience was overall enjoyable. Both Persons A and B played again later.
 
 ---
  
