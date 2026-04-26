@@ -3,4 +3,4 @@ We conducted usability testing to evaluate how real users interact with our appl
 Our process consisted of two rounds of testing. In the first round, we gathered initial feedback and we then carried out a second round of testing to validate changes and new features and ensure that the user experience had been effectively enhanced.
 
 - [Usability Tests Round 1](https://github.com/Arquisoft/yovi_en2c/wiki/Real-Users-Usability-Test) (16/04/2026)
-- [Usability Tests Round 2] (26/04/2026)
+- [Usability Tests Round 2](https://github.com/Arquisoft/yovi_en2c/wiki/Real-Users-Usability-Test-Round-2) (26/04/2026)
