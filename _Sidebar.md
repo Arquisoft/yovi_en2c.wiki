@@ -33,7 +33,7 @@
 * [📄 Load Testing Results](https://github.com/Arquisoft/yovi_en2c/wiki/Load-Testing-Results)
 
  ### Usability
-*   [📋 Usability Test (16/04/2026)](https://github.com/Arquisoft/yovi_en2c/wiki/Real-Users-Usability-Test)
+*   [📋 Usability Test](https://github.com/Arquisoft/yovi_en2c/wiki/Real-Users-Usability-Test)
 *   [✅ Post-Test Improvements](https://github.com/Arquisoft/yovi_en2c/wiki/UI-Usability-Improvements)
 
 ## 📅 Meetings
