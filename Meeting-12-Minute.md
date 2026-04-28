@@ -1,5 +1,5 @@
 # Meeting 12
-- 📆 7nd APril 2026
+- 📆 14th APril 2026
 - ⏰ 11:20 - 13:00 
 
 ## 🗣️ Participants
